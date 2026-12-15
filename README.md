@@ -1,4 +1,4 @@
-# ex_dataapi_aws
+# ex_dataapi_aws 
 Blog Example for Snowflake Data API on AWS
 
 This repository is an example of building a data API on data hosted
